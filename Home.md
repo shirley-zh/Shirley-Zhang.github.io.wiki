@@ -20,7 +20,7 @@ Address:No.5, Liyuan City Garden, Dishuisi Road, Jingshan County, Hubei Province
 ### EDUCATION BACKGROUND ###
 
 **09/2015--07/2018  
-Zhongnan University of Economics and Law  Hubei, China** 
+Zhongnan University of Economics and Law,  Hubei, China** 
 
 -Master of Management in Enterprises Management (GPA:84.4)
 
@@ -29,7 +29,7 @@ Zhongnan University of Economics and Law  Hubei, China**
 -Major Courses: Mid-level Econometrics, Management Economics, Intermediate Macroeconomics, Financial Management, Organization Behavioristics, Enterprise System and Corporate Governance, Logistics and Supply-chain, etc.
 
 **09/2011--07/2015
-Zhongnan University of Economics and Law  Hubei, China**         
+Zhongnan University of Economics and Law,  Hubei, China**         
 
 -Bachelor of Management in Business Administration (GPA:86.5/ 3.42)
 
